@@ -181,8 +181,9 @@ The Bridal Makeup Booking System provides a convenient online platform for bride
 
 ## 13. Author
 
-**Student Name:** UMURERWA DENYSE  
-**Department:** Business Information Technology  
+########**Student Name:**##### 
+UMURERWA DENYSE  
+######**Department:**###### Business Information Technology  
 **Institution:** University of Rwanda  
 **Project:** Bridal Makeup Booking System
 =======
