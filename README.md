@@ -166,6 +166,7 @@ The following functionalities should be tested:
 2.  Invalid login credentials.
   <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
 3. User logout.
+
 4. Viewing makeup artists.
 <img width="948" height="482" alt="image" src="https://github.com/user-attachments/assets/b9920ebe-f099-43f1-b769-a14b70581255" />
 
@@ -173,6 +174,9 @@ The following functionalities should be tested:
 <img width="941" height="479" alt="image" src="https://github.com/user-attachments/assets/57ff0018-da7c-4310-a731-2a2e15adf950" />
 
 6. Submitting a booking.
+<img width="947" height="479" alt="Screenshot 2026-12-01 192050" src="https://github.com/user-attachments/assets/6e5cac36-902b-49d6-9482-93f7270be0e2" />
+
+
 7. Viewing personal bookings.
 8. Confirming a booking as administrator.
 19. Cancelling a booking.
