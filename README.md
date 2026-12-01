@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Bridal Makeup Booking System
 
 ## 1. Project Overview
@@ -161,15 +161,17 @@ The project includes security-related functionality such as:
 The following functionalities should be tested:
 
 1. User registration and login.
-2. Invalid login credentials.
-3. User logout.
-4. Viewing makeup artists.
-5. Viewing makeup services.
-6. Submitting a booking.
-7. Viewing personal bookings.
-8. Confirming a booking as administrator.
-9. Cancelling a booking.
-10. Database connection.
+  <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
+
+3. Invalid login credentials.
+4. User logout.
+5. Viewing makeup artists.
+6. Viewing makeup services.
+7. Submitting a booking.
+8. Viewing personal bookings.
+9. Confirming a booking as administrator.
+10. Cancelling a booking.
+11. Database connection.
 
 ## 11. Project Demonstration
 
@@ -181,12 +183,11 @@ The Bridal Makeup Booking System provides a convenient online platform for bride
 
 ## 13. Author
 
-########**Student Name:**##### 
-UMURERWA DENYSE  
-######**Department:**###### Business Information Technology  
+**Student Name:** 
+**Department:** Business Information Technology  
 **Institution:** University of Rwanda  
 **Project:** Bridal Makeup Booking System
-=======
+
 # BIT-Y3-G2-224016626---BMBS-
 Bridal makeup booking system helps brides to book makeup artists and artist manages schedules
->>>>>>> aa8cc8db91f7b9b6874eeff640c31d0400b2923c
+
