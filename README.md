@@ -161,9 +161,10 @@ The project includes security-related functionality such as:
 The following functionalities should be tested:
 
 1. User registration and login.
+2.  Invalid login credentials.
   <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
 
-3. Invalid login credentials.
+3.
 4. User logout.
 5. Viewing makeup artists.
 6. Viewing makeup services.
