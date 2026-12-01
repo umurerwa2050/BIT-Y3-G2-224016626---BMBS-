@@ -163,16 +163,14 @@ The following functionalities should be tested:
 1. User registration and login.
 2.  Invalid login credentials.
   <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
-
-3.
-4. User logout.
-5. Viewing makeup artists.
-6. Viewing makeup services.
-7. Submitting a booking.
-8. Viewing personal bookings.
-9. Confirming a booking as administrator.
-10. Cancelling a booking.
-11. Database connection.
+3. User logout.
+4. Viewing makeup artists.
+5. Viewing makeup services.
+6. Submitting a booking.
+7. Viewing personal bookings.
+8. Confirming a booking as administrator.
+19. Cancelling a booking.
+10. Database connection.
 
 ## 11. Project Demonstration
 
