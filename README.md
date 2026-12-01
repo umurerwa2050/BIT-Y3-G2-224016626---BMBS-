@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bridal Makeup Booking System
 
 ## 1. Project Overview
@@ -184,3 +185,7 @@ The Bridal Makeup Booking System provides a convenient online platform for bride
 **Department:** Business Information Technology  
 **Institution:** University of Rwanda  
 **Project:** Bridal Makeup Booking System
+=======
+# BIT-Y3-G2-224016626---BMBS-
+Bridal makeup booking system helps brides to book makeup artists and artist manages schedules
+>>>>>>> aa8cc8db91f7b9b6874eeff640c31d0400b2923c
