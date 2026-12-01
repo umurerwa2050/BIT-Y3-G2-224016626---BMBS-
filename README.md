@@ -161,11 +161,17 @@ The project includes security-related functionality such as:
 The following functionalities should be tested:
 
 1. User registration and login.
+<img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/c5d0218d-7c04-40ee-980b-d09492545be6" />
+
 2.  Invalid login credentials.
   <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
 3. User logout.
 4. Viewing makeup artists.
+<img width="948" height="482" alt="image" src="https://github.com/user-attachments/assets/b9920ebe-f099-43f1-b769-a14b70581255" />
+
 5. Viewing makeup services.
+<img width="941" height="479" alt="image" src="https://github.com/user-attachments/assets/57ff0018-da7c-4310-a731-2a2e15adf950" />
+
 6. Submitting a booking.
 7. Viewing personal bookings.
 8. Confirming a booking as administrator.
