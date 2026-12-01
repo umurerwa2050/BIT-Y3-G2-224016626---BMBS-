@@ -1,0 +1,610 @@
+
+/* =========================================
+   1. CSS VARIABLES
+========================================= */
+:root {
+    --primary-color: #7b3f55;
+    --primary-light: #a65f78;
+    --primary-dark: #4d2435;
+    --accent-color: #d8a7b8;
+    --accent-hover: #c58da2;
+
+    --text-color: #333333;
+    --text-light: #666666;
+    --background-color: #fff8fa;
+    --white: #ffffff;
+    --border-color: #dddddd;
+
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    --spacing-md: 20px;
+    --spacing-lg: 30px;
+    --spacing-xl: 50px;
+
+    --radius-md: 8px;
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --transition-normal: 0.3s ease;
+}
+
+/* =========================================
+   2. CSS RESET
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   3. GENERAL BODY STYLING
+========================================= */
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+/* =========================================
+   4. CONTAINER
+========================================= */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   5. HEADER
+========================================= */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: var(--spacing-md) 0;
+    box-shadow: var(--shadow-md);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+.tagline {
+    color: var(--white);
+    font-size: 0.875rem;
+    font-style: italic;
+}
+
+/* =========================================
+   6. NAVIGATION
+========================================= */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.main-nav a {
+    display: inline-block;
+    color: var(--white);
+    padding: 10px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color var(--transition-normal);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: var(--primary-light);
+}
+
+/* =========================================
+   7. HERO SECTION
+========================================= */
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--primary-light)
+    );
+    color: var(--white);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+/* =========================================
+   8. HERO BUTTONS
+========================================= */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all var(--transition-normal);
+}
+
+.btn-primary {
+    background-color: var(--white);
+    color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--white);
+    color: var(--primary-color);
+}
+
+/* =========================================
+   9. FOOTER
+========================================= */
+.main-footer {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    text-align: center;
+    padding: var(--spacing-lg);
+}
+
+/* =========================================
+   10. GENERAL SECTION STYLING
+========================================= */
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #702b45;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* =========================================
+   11. SERVICES AND ARTISTS CARDS
+========================================= */
+.card-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service-card,
+.artist-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 220px;
+    text-align: center;
+}
+
+.service-card h3,
+.artist-card h3 {
+    color: #a34b69;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   12. WHY CHOOSE US
+========================================= */
+.why-us {
+    background-color: #f9edf1;
+}
+
+.benefits {
+    display: flex;
+    gap: 25px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.benefits div {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* =========================================
+   13. STATISTICS
+========================================= */
+.statistics {
+    background-color: #702b45;
+    color: var(--white);
+}
+
+.statistics h2 {
+    color: var(--white);
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.stats-container h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   14. ABOUT PAGE STYLING
+========================================= */
+.page-header {
+    background-color: #f9edf1;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.page-header h2 {
+    color: #702b45;
+    margin-bottom: 12px;
+}
+
+.content-section {
+    padding: 50px 0;
+}
+
+.content-block {
+    background-color: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content-block h3 {
+    color: #a34b69;
+    margin-bottom: 15px;
+}
+
+.user-types {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.user-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: #f9edf1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.user-card h4 {
+    color: #702b45;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   15. ARTIST SEARCH
+========================================= */
+.artist-search-label {
+    display: block;
+    max-width: 600px;
+    margin: 0 auto 8px;
+    font-weight: 600;
+}
+
+#artist-search {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font: inherit;
+}
+
+#artist-search:focus {
+    outline: 2px solid var(--primary-light);
+    border-color: var(--primary-color);
+}
+
+#artist-search-status {
+    min-height: 1.6em;
+    margin-bottom: 12px;
+    text-align: center;
+    color: var(--primary-dark);
+}
+
+#artist-results .artist-card[hidden] {
+    display: none;
+}
+
+/* =========================================
+   16. BOOKING FORM
+========================================= */
+.booking-section {
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background-color: #f9edf1;
+}
+
+#booking-form {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#booking-form h2,
+#form-message {
+    text-align: center;
+}
+
+#booking-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#booking-form button {
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#form-message {
+    min-height: 1.6em;
+}
+
+#form-message.is-error {
+    color: #a1263d;
+}
+
+#form-message.is-success {
+    color: #26734d;
+}
+
+/* =========================================
+   17. REGISTRATION PAGE
+========================================= */
+.register-section {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 15px;
+    background-color: #f9edf1;
+}
+
+#register-form {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#register-form h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+#register-form label {
+    font-weight: 600;
+}
+
+#register-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#register-form input:focus {
+    outline: 2px solid var(--primary-light);
+    border-color: var(--primary-color);
+}
+
+#register-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-normal);
+}
+
+#register-form button:hover {
+    background-color: var(--primary-dark);
+}
+
+#register-message {
+    text-align: center;
+    color: var(--primary-color);
+}
+
+/* =========================================
+   18. BOOKING STATUS DESIGN
+========================================= */
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: capitalize;
+    border: 2px solid blue;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-confirmed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* =========================================
+   19. RESPONSIVE DESIGN
+========================================= */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        margin-top: var(--spacing-md);
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 1.75rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .card-container,
+    .benefits {
+        flex-direction: column;
+    }
+
+    .stats-container {
+        gap: 25px;
+    }
+
+    #booking-form,
+    #register-form {
+        padding: 24px;
+    }
+}
+
+/* PROJECT DEMONSTRATION INSIDE HERO */
+.demo-video {
+    max-width: 850px;
+    margin: 45px auto 0;
+    text-align: center;
+}
+
+.demo-video h2 {
+    margin-bottom: 12px;
+}
+
+.demo-video-placeholder {
+    max-width: 750px;
+    aspect-ratio: 16 / 9;
+    margin: 20px auto 0;
+    padding: 20px;
+    background-color: #4d2435;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.demo-video-placeholder h3 {
+    margin: 15px 0 8px;
+}
+
+.demo-video-placeholder p {
+    color: #f5dce5;
+}
+
+.play-icon {
+    font-size: 45px;
+    color: #d8a7b8;
+}
+
+/* PROJECT DEMONSTRATION VIDEO */
+.demo-video-player {
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto 0;
+}
+
+.demo-video-player video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    background-color: #4d2435;
+    object-fit: contain;
+}
