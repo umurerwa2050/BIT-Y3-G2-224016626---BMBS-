@@ -184,8 +184,10 @@ The following functionalities should be tested:
 <img width="949" height="481" alt="image" src="https://github.com/user-attachments/assets/1ca0735d-7bb6-4806-ac47-da81c04d0f77" />
 
 9. Cancelling a booking.
-10. Database connection.
+<img width="951" height="440" alt="image" src="https://github.com/user-attachments/assets/1fcda6f3-0303-4afa-b761-d9262733db1a" />
 
+10. Database connection.
+<img width="955" height="81" alt="image" src="https://github.com/user-attachments/assets/8bf1a0e4-0d58-4cc1-905a-b573cebc721b" />
 ## 11. Project Demonstration
 
 [Watch Project Demonstration Video](videos/project-demo.mp4)
@@ -197,7 +199,7 @@ The Bridal Makeup Booking System provides a convenient online platform for bride
 
 ## 13. Author
 
-**Student Name:** 
+**Student Name:** UMURERWA Denyse
 **Department:** Business Information Technology  
 **Institution:** University of Rwanda  
 **Project:** Bridal Makeup Booking System
