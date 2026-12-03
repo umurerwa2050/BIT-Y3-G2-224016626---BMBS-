@@ -165,7 +165,8 @@ The following functionalities should be tested:
 
 2.  Invalid login credentials.
   <img width="953" height="461" alt="image" src="https://github.com/user-attachments/assets/c3931ca4-9b03-4e10-b019-8dea9ce4a1e4" />
-3. User logout.
+3. Adding new servise
+<img width="950" height="471" alt="image" src="https://github.com/user-attachments/assets/79045889-fcd0-448a-8c5e-740c8aec1d7b" />
 
 4. Viewing makeup artists.
 <img width="948" height="482" alt="image" src="https://github.com/user-attachments/assets/b9920ebe-f099-43f1-b769-a14b70581255" />
@@ -192,9 +193,7 @@ The following functionalities should be tested:
 
 [Watch Project Demonstration Video](videos/project-demo.mp4)
 
-## 12. Conclusion<img width="947" height="476" alt="Screenshot 2026-12-03 113744" src="https://github.com/user-attachments/assets/bdac28a6-b068-4348-90b3-f51dc6d10bd0" />
-
-
+## 12. Conclusion
 The Bridal Makeup Booking System provides a convenient online platform for brides to find makeup artists and book bridal makeup services. It also supports artists and administrators in managing booking-related activities.
 
 ## 13. Author
