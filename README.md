@@ -178,15 +178,20 @@ The following functionalities should be tested:
 
 
 7. Viewing personal bookings.
+<img width="947" height="481" alt="Screenshot 2026-12-03 112329" src="https://github.com/user-attachments/assets/8cc0ac66-9309-4465-98a4-f09ca38ab737" />
+
 8. Confirming a booking as administrator.
-19. Cancelling a booking.
+<img width="949" height="481" alt="image" src="https://github.com/user-attachments/assets/1ca0735d-7bb6-4806-ac47-da81c04d0f77" />
+
+9. Cancelling a booking.
 10. Database connection.
 
 ## 11. Project Demonstration
 
 [Watch Project Demonstration Video](videos/project-demo.mp4)
 
-## 12. Conclusion
+## 12. Conclusion<img width="947" height="476" alt="Screenshot 2026-12-03 113744" src="https://github.com/user-attachments/assets/bdac28a6-b068-4348-90b3-f51dc6d10bd0" />
+
 
 The Bridal Makeup Booking System provides a convenient online platform for brides to find makeup artists and book bridal makeup services. It also supports artists and administrators in managing booking-related activities.
 
