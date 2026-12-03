@@ -184,7 +184,7 @@ The following functionalities should be tested:
 
 ## 11. Project Demonstration
 
-A demonstration video showing the main system functionalities will be added here.
+[Watch Project Demonstration Video](videos/project-demo.mp4)
 
 ## 12. Conclusion
 
