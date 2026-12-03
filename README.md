@@ -188,7 +188,8 @@ The following functionalities should be tested:
 <img width="951" height="440" alt="image" src="https://github.com/user-attachments/assets/1fcda6f3-0303-4afa-b761-d9262733db1a" />
 
 10. Database connection.
-<img width="955" height="81" alt="image" src="https://github.com/user-attachments/assets/8bf1a0e4-0d58-4cc1-905a-b573cebc721b" />
+<img width="955" height="80" alt="image" src="https://github.com/user-attachments/assets/1c0eea1a-10c4-40f3-9994-7146c06c7378" />
+
 ## 11. Project Demonstration
 
 [Watch Project Demonstration Video](videos/project-demo.mp4)
